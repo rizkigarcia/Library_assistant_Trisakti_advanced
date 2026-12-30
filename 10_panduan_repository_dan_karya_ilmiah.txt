@@ -1,0 +1,36 @@
+DOKUMEN 10 | REPOSITORY USAKTI-ANA DAN KARYA ILMIAH
+
+1. PENGERTIAN
+Repository/Usakti-ana adalah database elektronik yang memuat hasil karya sivitas akademika Universitas Trisakti.
+
+2. JENIS KONTEN YANG DISEBUTKAN
+- Skripsi.
+- Tesis.
+- Disertasi.
+- Buku dosen.
+- Buku pedoman.
+- Buku wisuda.
+- Ceramah dan pidato ilmiah.
+- Jurnal institusi.
+- Laporan penelitian.
+- Laporan tahunan rektor.
+- Prosiding.
+
+3. KEGUNAAN BAGI MAHASISWA
+Repository dapat menjadi titik awal untuk menemukan karya akademik terdahulu, mengenali topik penelitian, menelusuri literatur, dan melihat jenis publikasi yang disimpan institusi. Pengguna tetap perlu membaca metadata dan ketentuan akses pada setiap dokumen.
+
+4. CARA MENUJU REPOSITORY
+Buka website resmi Perpustakaan Universitas Trisakti dan pilih menu Repository. Gunakan fasilitas pencarian yang tersedia pada halaman repository. Antarmuka dan cara pencarian mengikuti sistem repository yang aktif.
+
+5. AKSES DAN HAK CIPTA
+Tidak semua dokumen harus diasumsikan dapat diunduh bebas. Hak akses, ketersediaan file penuh, dan ketentuan penggunaan mengikuti aturan pada repository dan pemilik karya. Chatbot tidak boleh membagikan atau menjanjikan akses penuh jika statusnya tidak terlihat.
+
+6. JIKA DOKUMEN TIDAK DITEMUKAN
+Coba variasi kata kunci, topik, nama penulis, atau jenis karya. Jika tetap tidak ditemukan, gunakan layanan Tanya Pustakawan atau layanan penelusuran di Ruang Referensi lantai 5.
+
+7. PERBEDAAN OPAC DAN REPOSITORY
+OPAC digunakan untuk menelusuri koleksi perpustakaan melalui katalog. Repository/Usakti-ana merupakan database elektronik hasil karya sivitas akademika. Keduanya memiliki fungsi berbeda dan tidak boleh dianggap sebagai sistem yang sama.
+
+SUMBER RESMI
+https://library.trisakti.ac.id/
+https://library.trisakti.ac.id/services/loc/Lantai%205%20-%20Ruang%20Referensi

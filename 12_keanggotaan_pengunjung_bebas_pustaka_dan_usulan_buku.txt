@@ -1,0 +1,27 @@
+DOKUMEN 12 | KEANGGOTAAN, PENGUNJUNG, BEBAS PUSTAKA, DAN USULAN KOLEKSI
+
+1. KEANGGOTAAN
+Situs layanan menyebut aktivasi keanggotaan sivitas akademika diperlukan agar pengguna dapat melakukan transaksi peminjaman/pengembalian dan memperoleh login untuk memanfaatkan bahan perpustakaan cetak maupun elektronik. Persyaratan dokumen, proses aktivasi, waktu penyelesaian, dan ketentuan kategori anggota tidak dirinci dalam sumber yang diperiksa.
+
+2. PENGUNJUNG DARI LUAR UNIVERSITAS TRISAKTI
+Halaman layanan Tata Usaha mencantumkan layanan bagi pengunjung dari luar Universitas Trisakti atau instansi lain. Sumber tidak merinci persyaratan identitas, biaya, batas akses, atau prosedur kunjungan. Pengunjung eksternal sebaiknya mengonfirmasi aturan sebelum datang.
+
+3. BEBAS PUSTAKA
+Bebas pustaka adalah surat keterangan bahwa mahasiswa tidak mempunyai pinjaman buku atau denda pada perpustakaan setelah menyelesaikan studi. Persyaratan administrasi, alur pengajuan, waktu penerbitan, dan kanal pengajuan harus mengikuti petunjuk resmi yang berlaku.
+
+4. UNGGAH MANDIRI
+Website perpustakaan menyediakan menu Unggah Mandiri dan menampilkan informasi persyaratan unggah mandiri. Untuk persyaratan terbaru, gunakan pengumuman atau halaman resmi yang sedang aktif. Jangan menggunakan persyaratan dari tahun sebelumnya tanpa pemeriksaan.
+
+5. USULAN BUKU
+Website perpustakaan menyediakan fitur Usulan Buku. Fitur ini menjadi kanal bagi pemustaka untuk menyampaikan usulan koleksi. Ketersediaan formulir, syarat, dan keputusan pengadaan mengikuti ketentuan perpustakaan.
+
+6. SUMBANGAN BUKU DAN KOLEKSI USAKTIANA
+Halaman layanan mencantumkan formulir sumbangan buku ke perpustakaan dan formulir penerimaan koleksi Usaktiana. Koleksi Usaktiana dijelaskan sebagai koleksi khas/khusus yang mencerminkan hasil pemikiran, penelitian, serta aktivitas akademik Universitas Trisakti.
+
+7. PANDUAN RESPONS CHATBOT
+Jika pengguna bertanya syarat detail, biaya, tenggat, atau prosedur administratif yang tidak tercantum dalam sumber, jangan membuat daftar persyaratan sendiri. Berikan definisi dan arahkan ke halaman resmi atau petugas yang sesuai.
+
+SUMBER RESMI
+https://library.trisakti.ac.id/
+https://library.trisakti.ac.id/services/loc/Lantai%205%20-%20Ruang%20Tata%20Usaha
+https://library.trisakti.ac.id/contact

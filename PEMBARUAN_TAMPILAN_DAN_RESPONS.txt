@@ -1,0 +1,1 @@
+Desain navy/putih dan logo Trisakti dipertahankan dari versi sebelumnya. Mesin generasi diganti dari Gemini ke OpenRouter Free Models. Pencarian dokumen dilepaskan dari Gemini Embedding dan sekarang berjalan lokal menggunakan BM25 + TF-IDF. Seluruh 38 dokumen knowledge base dipertahankan.

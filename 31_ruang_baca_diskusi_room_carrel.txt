@@ -1,0 +1,23 @@
+DOKUMEN 31 | RUANG BACA, RUANG DISKUSI, DAN ROOM CARREL
+
+LOKASI
+Ketiga ruang berada di lantai 2 Gedung M, Kampus A.
+
+RUANG BACA
+Digunakan untuk membaca dan belajar. Pengguna diharapkan menjaga ketenangan, merapikan area setelah digunakan, dan mengikuti aturan petugas.
+
+RUANG DISKUSI
+Ditujukan untuk kegiatan diskusi atau kerja kelompok. Website mencantumkan layanan peminjaman ruang diskusi. Namun, tata cara reservasi, kapasitas, durasi, dan syarat pemakaian harus dikonfirmasi kepada petugas.
+
+ROOM CARREL
+Ruang khusus bagi pemustaka yang memerlukan suasana lebih tenang untuk belajar atau bekerja secara mandiri. Prosedur pemesanan dan ketersediaan tidak dirinci pada sumber yang diperiksa.
+
+TIPS MEMILIH RUANG
+- Membaca atau belajar biasa: Ruang Baca.
+- Diskusi bersama kelompok: Ruang Diskusi.
+- Belajar mandiri dengan suasana tenang: Room Carrel.
+
+ATURAN CHATBOT
+Jangan menjanjikan ruang kosong atau menerima reservasi. Arahkan pengguna untuk memeriksa ketersediaan dan prosedur kepada petugas.
+
+SUMBER: https://library.trisakti.ac.id/services/loc/Lantai%202%20-%20Ruang%20Baca ; https://library.trisakti.ac.id/contact

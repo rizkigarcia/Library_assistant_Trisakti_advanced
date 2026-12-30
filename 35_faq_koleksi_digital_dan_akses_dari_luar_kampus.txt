@@ -1,0 +1,27 @@
+DOKUMEN 35 | FAQ KOLEKSI DIGITAL DAN AKSES DARI LUAR KAMPUS
+
+T: Apakah jurnal elektronik bisa diakses dari luar kampus?
+J: FAQ resmi menyatakan jurnal elektronik dapat diakses dari luar kampus. Cara login dan cakupan akses mengikuti ketentuan masing-masing penyedia.
+
+T: Apakah semua e-book dan jurnal gratis?
+J: Tidak boleh diasumsikan demikian. Halaman e-Resources mengelompokkan sumber berlangganan dan sumber gratis. Periksa keterangan pada tiap layanan.
+
+T: Di mana mencari e-book?
+J: Periksa kategori e-book berlangganan atau E-book of Usakti pada halaman e-Resources.
+
+T: Di mana mencari jurnal gratis?
+J: Periksa bagian Free E-Journals pada halaman e-Resources.
+
+T: Di mana mencari sumber peraturan?
+J: Halaman e-Resources mencantumkan Regulatory Database/Database Peraturan.
+
+T: Di mana mencari data statistik?
+J: Halaman e-Resources mencantumkan Statistik Indonesia.
+
+T: Login gagal, apa yang harus dilakukan?
+J: Periksa petunjuk resmi penyedia dan hubungi pustakawan jika masih gagal. Jangan mengirim password atau OTP ke chatbot.
+
+T: Apakah chatbot dapat membuka seluruh artikel berbayar?
+J: Tidak. Chatbot ini tidak menjamin akses ke konten berlangganan. Pengguna harus mengikuti hak akses dari penyedia.
+
+SUMBER: https://library.trisakti.ac.id/eresources ; https://library.trisakti.ac.id/faq

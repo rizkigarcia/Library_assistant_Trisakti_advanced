@@ -1,0 +1,26 @@
+DOKUMEN 27 | MENDELEY, SITASI, DAN MANAJEMEN REFERENSI
+
+TUJUAN
+Membantu mahasiswa mengelola sumber yang digunakan dalam tugas dan penelitian. Website perpustakaan menyediakan tautan unduhan Aplikasi Mendeley.
+
+ALUR KERJA UMUM
+1. Kumpulkan sumber dari OPAC, Repository, e-Resources, jurnal, atau situs penerbit.
+2. Simpan metadata bibliografi: penulis, judul, tahun, nama jurnal/penerbit, volume, nomor, halaman, DOI/URL.
+3. Masukkan metadata ke aplikasi pengelola referensi seperti Mendeley.
+4. Periksa kembali metadata karena hasil impor otomatis dapat keliru.
+5. Pilih gaya sitasi sesuai pedoman dosen/fakultas.
+6. Sisipkan sitasi dalam teks dan buat daftar pustaka.
+7. Cocokkan seluruh sitasi dengan daftar pustaka.
+
+HAL YANG SERING SALAH
+- Nama penulis tertukar.
+- Tahun atau judul tidak lengkap.
+- DOI salah salin.
+- Jenis dokumen salah dipilih.
+- Gaya sitasi tidak konsisten.
+- Referensi di daftar pustaka tidak pernah dikutip atau sebaliknya.
+
+PENTING
+Mendeley membantu mengelola referensi, tetapi tidak menjamin semua metadata benar. Mahasiswa tetap harus memeriksa hasil dan mengikuti pedoman sitasi yang ditentukan.
+
+SUMBER: https://library.trisakti.ac.id/ (menu Unduh memuat Aplikasi Mendeley)

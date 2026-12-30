@@ -1,0 +1,51 @@
+DOKUMEN 01 | PROFIL, LOKASI, DAN JAM OPERASIONAL
+PERPUSTAKAAN PUSAT UNIVERSITAS TRISAKTI - KAMPUS A
+Versi knowledge base: 17 Desember 2026
+Sumber primer: https://library.trisakti.ac.id/contact
+Sumber pendukung: https://library.trisakti.ac.id/
+
+A. IDENTITAS DAN ALAMAT
+Nama: Universitas Trisakti Library / Perpustakaan Universitas Trisakti.
+Alamat: Kampus A, Gedung M, Jalan Kyai Tapa No. 1, Grogol, Jakarta Barat 11440.
+Nomor Pokok Perpustakaan (NPP) yang tercantum di situs: 3173022D2020255.
+
+B. PEMBAGIAN LANTAI
+Lantai 2:
+- Ruang Baca.
+- Ruang Diskusi.
+- Room Carrel.
+
+Lantai 3:
+- Ruang Sirkulasi.
+- Layanan peminjaman dan pengembalian buku.
+
+Lantai 5:
+- Ruang Kepala UPT Perpustakaan.
+- Ruang Administrasi dan Pengadaan.
+- Ruang Pengolahan Buku.
+- Ruang Referensi dan Fotokopi.
+- Ruang Multimedia/Audio Visual.
+
+C. JAM LAYANAN YANG TERCANTUM DI HALAMAN KONTAK
+- Senin-Kamis: 08.00-18.00 WIB.
+- Jumat: 08.00-11.00 WIB dan 13.00-18.00 WIB.
+- Sabtu: 08.00-12.00 WIB, dengan keterangan "Jam Layanan Online".
+
+PENTING:
+Jam layanan pada halaman FAQ menuliskan Senin-Jumat 08.00-18.00 WIB secara ringkas. Untuk rincian hari, gunakan tabel pada halaman Kontak. Hari Sabtu disebut sebagai layanan online; jangan menyimpulkan layanan tatap muka di gedung buka pada Sabtu. Jam dapat berubah, sehingga sarankan pengguna mengecek situs atau menghubungi petugas sebelum datang.
+
+D. KONTAK UTAMA
+Telepon: (021) 5663232.
+Ekstensi yang dicantumkan pada halaman kontak: 8112, 8113, 8114, 8151, 8194, 8437.
+Telepon umum pada footer: (021) 5663232 Ext. 8113.
+Fax: (021) 5663232 Ext. 8151.
+Email: perpus@trisakti.ac.id.
+WhatsApp Tanya Pustakawan: 0821-1330-9179.
+WhatsApp Layanan Sirkulasi: 0812-9573-1951 (Senin-Jumat 08.00-16.00).
+WhatsApp Layanan Unggah Mandiri: 0851-3690-8868 (Senin-Jumat 08.00-16.00).
+
+ATURAN JAWABAN CHATBOT:
+Jika ditanya alamat, sebutkan Kampus A Gedung M, Jl. Kyai Tapa No. 1, Grogol, Jakarta Barat.
+Jika ditanya lokasi peminjaman/pengembalian, arahkan ke lantai 3.
+Jika ditanya ruang baca/diskusi, arahkan ke lantai 2.
+Jika ditanya Sabtu, jelaskan bahwa jadwal yang tercantum adalah layanan online 08.00-12.00, bukan konfirmasi layanan tatap muka.

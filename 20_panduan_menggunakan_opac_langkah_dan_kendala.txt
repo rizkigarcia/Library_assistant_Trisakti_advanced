@@ -1,0 +1,30 @@
+DOKUMEN 20 | PANDUAN OPAC: LANGKAH DAN KENDALA UMUM
+
+FUNGSI OPAC
+OPAC (Online Public Access Catalogue) digunakan untuk menelusuri katalog koleksi perpustakaan. Website perpustakaan menyebut OPAC terintegrasi dengan jaringan perpustakaan Universitas Trisakti.
+
+ALUR DASAR
+1. Buka https://library.trisakti.ac.id/.
+2. Pilih menu OPAC.
+3. Masukkan judul, nama pengarang, atau kata kunci subjek/topik.
+4. Periksa daftar hasil dan informasi bibliografi yang ditampilkan.
+5. Catat informasi yang diperlukan untuk menelusuri koleksi.
+6. Periksa ketersediaan/status melalui sistem atau petugas sebelum datang khusus untuk mengambil buku.
+
+JIKA HASIL TIDAK SESUAI
+- Kurangi kata yang terlalu spesifik.
+- Coba ejaan atau bentuk nama pengarang yang berbeda.
+- Gunakan kata inti dari judul.
+- Coba istilah Indonesia atau Inggris yang relevan.
+- Cari dengan subjek yang lebih luas.
+
+JIKA BUKU TIDAK ADA DI HASIL
+Ketiadaan hasil tidak selalu berarti topik tidak memiliki sumber. Coba variasi kata kunci, periksa Repository atau e-Resources jika sesuai, atau minta bantuan Tanya Pustakawan.
+
+JIKA STATUS TIDAK JELAS
+Jangan menganggap buku tersedia hanya karena judul muncul di katalog. Status dapat berubah akibat transaksi. Konfirmasi melalui OPAC atau Layanan Sirkulasi.
+
+BATASAN CHATBOT
+Chatbot berbasis dokumen ini tidak terhubung secara otomatis ke transaksi dan status real-time OPAC kecuali integrasi teknis khusus telah dipasang. Jangan mengaku telah mengecek stok atau status pinjaman secara langsung.
+
+SUMBER: https://library.trisakti.ac.id/ ; https://library.trisakti.ac.id/faq

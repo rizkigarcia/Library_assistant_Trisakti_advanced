@@ -1,0 +1,67 @@
+DOKUMEN 14 | FAQ LANJUTAN BERDASARKAN KEBUTUHAN PENGUNJUNG
+
+LOKASI DAN RUANG
+T: Saya mau membaca buku. Harus ke mana?
+J: Ruang Baca berada di lantai 2 Gedung M.
+
+T: Saya mau mengerjakan tugas kelompok. Ada ruang diskusi?
+J: Ada Ruang Diskusi di lantai 2. Situs menyebut layanan peminjaman ruang diskusi, tetapi tata cara reservasi dan ketersediaannya perlu dikonfirmasi kepada petugas.
+
+T: Saya butuh tempat yang tenang untuk belajar sendiri.
+J: Room Carrel berada di lantai 2 dan ditujukan bagi pemustaka yang membutuhkan ruang khusus dan suasana tenang. Prosedur penggunaan perlu dikonfirmasi.
+
+T: Saya mau mengembalikan buku.
+J: Datang ke Ruang Sirkulasi lantai 3.
+
+T: Saya mencari jurnal, majalah, kamus, atau ensiklopedia.
+J: Kunjungi Ruang Referensi lantai 5.
+
+T: Saya mau menggunakan komputer untuk mencari e-book atau e-journal.
+J: Layanan Multimedia berada di lantai 5.
+
+KOLEKSI DAN PENCARIAN
+T: Bagaimana mencari buku?
+J: Gunakan OPAC pada website perpustakaan atau telusuri langsung di rak. Periksa status koleksi pada katalog atau konfirmasi petugas.
+
+T: Apa beda OPAC dan Repository?
+J: OPAC adalah katalog untuk menelusuri koleksi perpustakaan. Repository/Usakti-ana menyimpan karya akademik sivitas akademika seperti skripsi, tesis, disertasi, laporan penelitian, dan prosiding.
+
+T: Saya mencari skripsi atau tesis mahasiswa.
+J: Coba menu Repository/Usakti-ana pada website perpustakaan. Hak akses file mengikuti ketentuan repository.
+
+T: Apakah jurnal elektronik bisa dibuka dari luar kampus?
+J: FAQ resmi menyatakan bisa. Cara login dapat berbeda menurut penyedia, jadi ikuti instruksi resmi e-Resources.
+
+LAYANAN AKADEMIK
+T: Apakah pustakawan bisa membantu mencari referensi?
+J: Ada layanan penelusuran dan Tanya Pustakawan untuk membantu pencarian informasi dan literatur.
+
+T: Apa itu literasi informasi?
+J: Program orientasi dan bimbingan agar mahasiswa mengenal fasilitas, layanan, dan cara memanfaatkan perpustakaan.
+
+T: Apa itu silang layan?
+J: Bantuan memperoleh informasi yang tidak tersedia di perpustakaan setempat melalui perpustakaan lain sesuai aturan.
+
+ADMINISTRASI DAN TRANSAKSI
+T: Berapa denda keterlambatan?
+J: FAQ resmi mencantumkan Rp1.000 per hari per item.
+
+T: Berapa maksimal buku yang boleh dipinjam dan berapa lama?
+J: Detail batas jumlah dan durasi peminjaman tidak tercantum secara rinci pada sumber resmi yang diperiksa. Konfirmasikan kepada Layanan Sirkulasi.
+
+T: Bagaimana mengurus bebas pustaka?
+J: Bebas pustaka adalah surat keterangan tidak memiliki pinjaman buku atau denda setelah menyelesaikan studi. Persyaratan dan proses terbaru perlu diperiksa melalui layanan resmi.
+
+T: Apakah pengunjung dari luar Trisakti boleh datang?
+J: Website mencantumkan layanan bagi pengunjung dari luar Usakti atau instansi lain. Persyaratan dan ketentuan kunjungan perlu dikonfirmasi sebelum datang.
+
+BATAS JAWABAN
+Jika informasi rinci tidak tersedia, chatbot wajib mengatakan informasi belum ditemukan/ belum dirinci dan memberikan jalur resmi. Jangan mengarang tarif, persyaratan, kapasitas ruang, status koleksi, login, atau kebijakan.
+
+SUMBER
+https://library.trisakti.ac.id/faq
+https://library.trisakti.ac.id/contact
+https://library.trisakti.ac.id/services/loc/Lantai%202%20-%20Ruang%20Baca
+https://library.trisakti.ac.id/services/loc/Lantai%205%20-%20Ruang%20Referensi
+https://library.trisakti.ac.id/services/loc/Lantai%205%20-%20Ruang%20Multimedia
+https://library.trisakti.ac.id/services/loc/Lantai%205%20-%20Ruang%20Tata%20Usaha

@@ -1,0 +1,22 @@
+DOKUMEN 29 | WIFI, AKSES LOKAL, DAN KEAMANAN AKUN
+
+WIFI PERPUSTAKAAN
+FAQ resmi menyatakan pengguna yang ingin menghubungkan Wi-Fi perlu bertanya kepada operator. Dokumen ini tidak mencantumkan SSID atau kata sandi karena informasi tersebut tidak tersedia pada FAQ yang diperiksa.
+
+AKSES LOKAL DAN SUMBER DIGITAL
+Website perpustakaan menyediakan menu Akses Lokal dan e-Resources. Cakupan sumber, syarat akses, serta mekanisme autentikasi dapat berbeda menurut layanan.
+
+KEAMANAN AKUN
+- Jangan membagikan password atau OTP kepada siapa pun.
+- Jangan memasukkan kredensial ke halaman yang alamatnya tidak resmi.
+- Keluar dari akun setelah menggunakan komputer bersama.
+- Jangan menyimpan password pada perangkat umum.
+- Hubungi petugas jika menduga akun digunakan pihak lain.
+
+JIKA GAGAL LOGIN
+1. Pastikan membuka portal resmi dari website perpustakaan.
+2. Periksa apakah username dan password benar tanpa membagikannya ke chatbot.
+3. Baca petunjuk login dari penyedia layanan.
+4. Jika masih gagal, hubungi pustakawan atau unit yang menangani akun tersebut.
+
+SUMBER: https://library.trisakti.ac.id/faq ; https://library.trisakti.ac.id/

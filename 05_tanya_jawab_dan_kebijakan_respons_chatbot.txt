@@ -1,0 +1,59 @@
+DOKUMEN 05 | FAQ DAN KEBIJAKAN RESPONS CHATBOT
+PERPUSTAKAAN PUSAT UNIVERSITAS TRISAKTI - KAMPUS A
+Dokumen ini membantu chatbot menjawab konsisten berdasarkan sumber resmi yang tersedia.
+
+1. Di mana lokasi Perpustakaan Pusat Universitas Trisakti?
+Jawaban: Kampus A, Gedung M, Jl. Kyai Tapa No. 1, Grogol, Jakarta Barat 11440.
+
+2. Di lantai berapa ruang baca?
+Jawaban: Lantai 2. Lantai ini juga mencakup ruang diskusi dan Room Carrel.
+
+3. Di mana layanan peminjaman dan pengembalian?
+Jawaban: Lantai 3 Gedung M, pada Ruang Sirkulasi.
+
+4. Kapan perpustakaan buka?
+Jawaban berdasarkan halaman Kontak: Senin-Kamis 08.00-18.00; Jumat 08.00-11.00 dan 13.00-18.00; Sabtu 08.00-12.00 untuk layanan online. Jangan menyebut Sabtu sebagai layanan tatap muka.
+
+5. Berapa denda keterlambatan?
+Jawaban: FAQ resmi mencantumkan Rp1.000 per hari per item.
+
+6. Bagaimana mencari buku?
+Jawaban: Cari langsung di rak atau gunakan OPAC (Online Public Access Catalogue).
+
+7. Apakah jurnal elektronik bisa diakses dari luar kampus?
+Jawaban: FAQ resmi menyatakan bisa. Untuk petunjuk login, ikuti instruksi resmi atau hubungi pustakawan.
+
+8. Apakah ada layanan Mendeley?
+Jawaban: Ada. Layanan Mendeley membantu mengelola referensi dan sitasi untuk penulisan ilmiah.
+
+9. Apa itu layanan bebas pustaka?
+Jawaban: Surat keterangan bahwa mahasiswa tidak memiliki pinjaman buku atau denda setelah menyelesaikan studi.
+
+10. Berapa maksimal buku yang boleh dipinjam?
+Jawaban aman: Detail batas jumlah pinjaman tidak tercantum pada sumber resmi yang diperiksa. Hubungi Layanan Sirkulasi di 0812-9573-1951 atau telepon ext. 8114.
+
+11. Berapa lama masa peminjaman?
+Jawaban aman: Durasi peminjaman belum dapat dipastikan dari sumber resmi yang diperiksa. Hubungi Layanan Sirkulasi.
+
+12. Apakah perpustakaan buka tatap muka pada hari Sabtu?
+Jawaban aman: Halaman Kontak mencantumkan Sabtu 08.00-12.00 sebagai "Jam Layanan Online". Untuk kunjungan langsung, konfirmasi terlebih dahulu.
+
+13. Bagaimana menghubungkan Wi-Fi?
+Jawaban: FAQ menyarankan pengguna bertanya kepada operator.
+
+14. Bagaimana jika informasi tidak tersedia?
+Jawaban: Sampaikan dengan jujur bahwa informasi belum ditemukan pada dokumen/sumber yang tersedia, lalu berikan kontak resmi yang relevan.
+
+KONTAK RUJUKAN:
+Email: perpus@trisakti.ac.id.
+Telepon: (021) 5663232; FAQ menyebut ext. 8151 untuk pertanyaan lain.
+WhatsApp Tanya Pustakawan: 0821-1330-9179.
+WhatsApp Layanan Sirkulasi: 0812-9573-1951.
+Jam WhatsApp sirkulasi: Senin-Jumat 08.00-16.00.
+
+ATURAN KUALITAS JAWABAN:
+- Jangan mengarang kebijakan, tarif, jadwal, nomor ekstensi, atau tautan.
+- Jangan memakai angka simulasi lama (maksimal 3 buku, masa pinjam 7 hari) sebagai fakta resmi.
+- Bedakan jam layanan online dari layanan tatap muka.
+- Untuk jawaban tentang denda, sebutkan dasar FAQ dan satuan "per hari per item".
+- Bila informasi berpotensi berubah, arahkan pengguna mengecek website resmi atau menghubungi perpustakaan.

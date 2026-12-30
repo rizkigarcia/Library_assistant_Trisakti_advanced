@@ -1,0 +1,37 @@
+DOKUMEN 03 | PEMINJAMAN, PENGEMBALIAN, KEANGGOTAAN, DAN DENDA
+PERPUSTAKAAN PUSAT UNIVERSITAS TRISAKTI - KAMPUS A
+Sumber primer:
+https://library.trisakti.ac.id/services/loc/Lantai%203%20-%20Ruang%20Sirkulasi
+https://library.trisakti.ac.id/faq
+https://library.trisakti.ac.id/contact
+
+A. PEMINJAMAN DAN PENGEMBALIAN
+Layanan sirkulasi di lantai 3 mencakup peminjaman, pengembalian, perpanjangan, dan pesan pinjam. Layanan ditujukan kepada sivitas akademika sesuai aturan yang berlaku.
+Situs layanan juga menyatakan aktivasi keanggotaan diperlukan agar sivitas akademika dapat melakukan peminjaman/pengembalian dan memperoleh login untuk menggunakan bahan perpustakaan cetak maupun elektronik.
+
+B. DENDA KETERLAMBATAN
+FAQ resmi mencantumkan denda keterlambatan:
+Rp1.000,00 per hari per item.
+
+Contoh perhitungan aritmetika berdasarkan tarif FAQ:
+- 1 item terlambat 1 hari: Rp1.000.
+- 1 item terlambat 3 hari: Rp3.000.
+- 2 item terlambat 3 hari: 2 x 3 x Rp1.000 = Rp6.000.
+Contoh tersebut adalah ilustrasi hitung, bukan pengganti perhitungan resmi petugas. Konfirmasi jumlah akhir kepada petugas sirkulasi.
+
+C. INFORMASI YANG BELUM DIRINCI DALAM SUMBER YANG DIPERIKSA
+- Batas maksimal jumlah buku untuk setiap kategori anggota.
+- Durasi peminjaman.
+- Persyaratan dokumen/identitas aktivasi anggota.
+- Batas dan prosedur perpanjangan.
+- Langkah rinci pemesanan buku.
+- Denda/penggantian untuk buku hilang atau rusak.
+- Perbedaan ketentuan berdasarkan jenis koleksi atau status anggota.
+
+D. PANDUAN JAWABAN CHATBOT
+Jika ditanya "berapa buku maksimal yang boleh dipinjam?", jangan menjawab angka 3. Angka tersebut berasal dari dokumen demo lama dan bukan ketentuan resmi yang telah diverifikasi.
+Jika ditanya "berapa lama masa pinjam?", jangan menjawab 7 hari. Durasi tersebut berasal dari dokumen demo lama dan belum terverifikasi sebagai kebijakan resmi.
+Jawaban yang disarankan:
+"Informasi batas jumlah dan lama peminjaman belum tercantum secara rinci pada sumber resmi yang tersedia. Silakan konfirmasi kepada Layanan Sirkulasi melalui WhatsApp 0812-9573-1951 (Senin-Jumat, 08.00-16.00) atau telepon (021) 5663232 ext. 8114."
+Jika ditanya tarif denda, jawab Rp1.000 per hari per item sesuai FAQ resmi.
+Lokasi layanan sirkulasi: Kampus A, Gedung M, lantai 3.

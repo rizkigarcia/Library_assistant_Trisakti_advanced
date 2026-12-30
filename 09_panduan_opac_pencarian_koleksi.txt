@@ -1,0 +1,37 @@
+DOKUMEN 09 | PANDUAN OPAC DAN PENCARIAN KOLEKSI
+
+1. APA ITU OPAC?
+OPAC adalah Online Public Access Catalogue, yaitu katalog daring untuk membantu pengguna menelusuri koleksi perpustakaan. Situs layanan menyatakan OPAC terintegrasi dengan sembilan perpustakaan di lingkungan Universitas Trisakti.
+
+2. KAPAN MENGGUNAKAN OPAC?
+Gunakan OPAC ketika ingin menelusuri apakah perpustakaan memiliki koleksi dengan judul, pengarang, atau topik tertentu. FAQ resmi juga menyarankan pengguna mencari langsung di rak atau menggunakan OPAC.
+
+3. ALUR UMUM PENCARIAN
+- Buka website resmi Perpustakaan Universitas Trisakti.
+- Pilih menu OPAC.
+- Masukkan kata kunci koleksi yang ingin dicari pada halaman katalog.
+- Periksa hasil pencarian yang ditampilkan oleh katalog.
+- Catat informasi bibliografi yang tersedia untuk membantu menemukan koleksi.
+- Jika lokasi rak, status pinjam, atau ketersediaan tidak jelas, konfirmasikan kepada petugas.
+
+Catatan: langkah di atas merupakan panduan umum penggunaan katalog. Nama kolom, tampilan, filter, dan detail status dapat berubah mengikuti sistem OPAC.
+
+4. JIKA BUKU TIDAK DITEMUKAN
+- Coba variasi kata kunci atau judul yang lebih singkat.
+- Periksa ejaan nama pengarang atau judul.
+- Coba telusuri topik dengan istilah yang lebih umum.
+- Tanyakan kepada petugas layanan referensi atau Tanya Pustakawan jika masih belum ditemukan.
+
+5. APAKAH HASIL OPAC MENJAMIN BUKU TERSEDIA?
+Tidak. Hasil katalog membantu penelusuran, tetapi chatbot tidak boleh menyatakan buku tersedia atau sedang berada di rak tanpa memeriksa status terkini di OPAC atau mengonfirmasi petugas.
+
+6. CAKUPAN
+Informasi resmi menyebut OPAC terintegrasi dengan sembilan perpustakaan Universitas Trisakti. Jangan menyimpulkan bahwa semua koleksi digital, e-book berlangganan, atau repository otomatis tercakup dalam satu hasil OPAC.
+
+TAUTAN
+Website perpustakaan: https://library.trisakti.ac.id/
+FAQ: https://library.trisakti.ac.id/faq
+
+SUMBER
+https://library.trisakti.ac.id/services/loc/Lantai%203%20-%20Ruang%20Sirkulasi
+https://library.trisakti.ac.id/faq

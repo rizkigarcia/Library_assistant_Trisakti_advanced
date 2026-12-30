@@ -1,0 +1,30 @@
+DOKUMEN 19 | STRATEGI KATA KUNCI DAN PENELUSURAN LITERATUR
+
+LANGKAH 1 - RUMUSKAN TOPIK
+Ubah topik tugas menjadi satu pertanyaan yang jelas. Contoh topik umum "pengaruh media sosial pada mahasiswa" dapat dipecah menjadi penggunaan media sosial, prestasi akademik, perilaku belajar, dan kelompok mahasiswa.
+
+LANGKAH 2 - BUAT KONSEP UTAMA
+Tentukan 2-4 konsep inti. Catat istilah Indonesia dan padanan bahasa Inggris yang relevan.
+
+LANGKAH 3 - GUNAKAN SINONIM
+Contoh: "media sosial" dapat diperluas menjadi social media, jejaring sosial, platform digital. Pilih sinonim yang benar-benar sepadan dengan konteks.
+
+LANGKAH 4 - GABUNGKAN KATA KUNCI
+- AND: mempersempit hasil dengan mengharuskan dua konsep muncul.
+- OR: memperluas hasil dengan sinonim atau istilah setara.
+- NOT: mengecualikan konsep yang tidak relevan; gunakan hati-hati.
+- Tanda kutip: mencari frasa yang berurutan jika sistem mendukungnya.
+
+LANGKAH 5 - PERBAIKI PENCARIAN
+Jika hasil terlalu banyak, tambahkan konsep atau batasi tahun/jenis dokumen jika fitur tersedia. Jika hasil terlalu sedikit, gunakan istilah lebih umum atau sinonim.
+
+LANGKAH 6 - CATAT HASIL
+Catat judul, penulis, tahun, nama jurnal/penerbit, volume/nomor, halaman, DOI atau tautan, serta tanggal akses bila diperlukan.
+
+PENGGUNAAN DI PERPUSTAKAAN
+Gunakan OPAC untuk menelusuri koleksi katalog. Gunakan halaman e-Resources untuk sumber elektronik yang disediakan atau ditautkan perpustakaan. Gunakan Repository untuk karya akademik sivitas akademika.
+
+CATATAN
+Nama fitur pencarian dan dukungan operator berbeda antarplatform. Jangan mengklaim semua operator bekerja di setiap database.
+
+SUMBER: https://library.trisakti.ac.id/ ; https://library.trisakti.ac.id/eresources
